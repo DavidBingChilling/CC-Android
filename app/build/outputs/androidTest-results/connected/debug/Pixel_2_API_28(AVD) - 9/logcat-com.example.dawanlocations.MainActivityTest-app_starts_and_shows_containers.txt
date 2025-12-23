@@ -1,0 +1,64 @@
+12-23 06:41:18.067 11719 11749 I TestRunner: started: app_starts_and_shows_containers(com.example.dawanlocations.MainActivityTest)
+12-23 06:41:18.124 11719 11749 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-23 06:41:18.156  2721  2721 I GoogleInputMethod: onFinishInput() : Dummy InputConnection bound
+12-23 06:41:18.156  2721  2721 I GoogleInputMethod: onStartInput() : Dummy InputConnection bound
+12-23 06:41:18.160  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:18.228  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:18.246  7925 11843 I PBSessionCacheImpl: Deleted sessionId[155103629633] from persistence.
+12-23 06:41:18.247  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:18.317 11719 11719 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@9956a4d
+12-23 06:41:18.390 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f5d965a in: PRE_ON_CREATE
+12-23 06:41:18.391 11719 11719 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-23 06:41:18.454 11719 11779 W .dawanlocation: Skipping duplicate class check due to unsupported classloader
+12-23 06:41:18.490 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f5d965a in: CREATED
+12-23 06:41:18.490 11719 11719 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.dawanlocations.presentation.MainActivity@f5d965a
+12-23 06:41:18.511 11719 11719 D MapsInitializer: preferredRenderer: null
+12-23 06:41:18.511 11719 11719 D zzcc    : preferredRenderer: null
+12-23 06:41:18.513 11719 11719 I Google Maps Android API: Google Play services package version: 16089022
+12-23 06:41:18.757  1938  1987 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+12-23 06:41:18.766  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:18.777 11811 11836 D EGL_emulation: eglMakeCurrent: 0xdf805120: ver 2 0 (tinfo 0xdf803350)
+12-23 06:41:18.801  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:18.832  1938  1947 I system_server: NativeAlloc concurrent copying GC freed 68828(3MB) AllocSpace objects, 42(1560KB) LOS objects, 35% free, 11MB/17MB, paused 844us total 950.197ms
+12-23 06:41:18.854  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:18.859 11719 11852 I okhttp.OkHttpClient: --> GET https://dawan.org/public/location/
+12-23 06:41:18.873  2560  2805 D EGL_emulation: eglMakeCurrent: 0xcbcc1dc0: ver 2 0 (tinfo 0xcbefef30)
+12-23 06:41:18.889 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f5d965a in: STARTED
+12-23 06:41:18.889 11719 11719 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.dawanlocations.presentation.MainActivity@f5d965a
+12-23 06:41:18.899 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f5d965a in: RESUMED
+12-23 06:41:18.899 11719 11719 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.dawanlocations.presentation.MainActivity@f5d965a
+12-23 06:41:18.901  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:18.983 11719 11852 I okhttp.OkHttpClient: <-- 200 https://dawan.org/public/location/ (123ms, unknown-length body)
+12-23 06:41:18.984  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:18.987  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:18.988  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:18.997  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6735ad1)
+12-23 06:41:19.009  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6735ad1)
+12-23 06:41:19.019 11719 11850 D HostConnection: HostConnection::get() New Host Connection established 0xc67972d0, tid 11850
+12-23 06:41:19.028 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:19.050  2560  2570 I s.nexuslaunche: NativeAlloc concurrent copying GC freed 12930(623KB) AllocSpace objects, 4(212KB) LOS objects, 39% free, 9MB/15MB, paused 1.358ms total 1.470s
+12-23 06:41:19.051  2560  2589 I s.nexuslaunche: WaitForGcToComplete blocked ProfileSaver on HeapTrim for 1.003s
+12-23 06:41:19.094  1938  1960 I ActivityManager: Displayed com.example.dawanlocations/.presentation.MainActivity: +845ms (total +1s704ms)
+12-23 06:41:19.125  2721  2721 I GoogleInputMethod: onFinishInput() : Dummy InputConnection bound
+12-23 06:41:19.125  2721  2721 I GoogleInputMethod: onStartInput() : Dummy InputConnection bound
+12-23 06:41:19.128  2560  2568 W System  : A resource failed to call release.
+12-23 06:41:19.142  2560  2568 W System  : A resource failed to call release.
+12-23 06:41:19.182  7925  7925 W SearchService: Abort, client detached.
+12-23 06:41:19.253 11719 11850 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:19.270  1775  2355 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.example.dawanlocations#0
+12-23 06:41:19.270  1775  2355 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.example.dawanlocations#0
+12-23 06:41:19.273  7925  7925 I Choreographer: Skipped 94 frames!  The application may be doing too much work on its main thread.
+12-23 06:41:19.279 11719 11850 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:19.279 11719 11850 D EGL_emulation: eglCreateContext: 0xdcd6e880: maj 1 min 0 rcv 1
+12-23 06:41:19.289  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4984832
+12-23 06:41:19.310  1775  1775 D SurfaceFlinger: duplicate layer name: changing Toast to Toast#1
+12-23 06:41:19.315  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:19.322  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:19.324  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:19.326 11719 11850 D EGL_emulation: eglMakeCurrent: 0xdcd6e880: ver 1 0 (tinfo 0xcc2eb220)
+12-23 06:41:19.348 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:19.419  2082  2101 I ndroid.systemu: NativeAlloc concurrent copying GC freed 20799(978KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 5MB/11MB, paused 606us total 1.810s
+12-23 06:41:19.425 11719 11719 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131230971/com.example.dawanlocations:id/mapContainer>
+12-23 06:41:19.429  1775  1886 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{e3ede4e token=Token{bb4f549 ActivityRecord{7c76f50 u0 com.example.dawanlocations.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity t41}}}#0
+12-23 06:41:19.469 11719 11719 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131230872/com.example.dawanlocations:id/detailsContainer>
+12-23 06:41:19.470 11719 11749 I TestRunner: finished: app_starts_and_shows_containers(com.example.dawanlocations.MainActivityTest)

@@ -1,0 +1,8 @@
+12-23 06:41:18.001 11719 11749 I TestRunner: started: insert_then_observe_returns_saved_center(com.example.dawanlocations.DatabasePersistenceAndroidTest)
+12-23 06:41:18.006  2560  2805 D EGL_emulation: eglMakeCurrent: 0xcbcc1dc0: ver 2 0 (tinfo 0xcbefef30)
+12-23 06:41:18.032 11719 11779 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:0 and remote module com.google.android.gms.googlecertificates:4
+12-23 06:41:18.032 11719 11779 I DynamiteModule: Selected remote version of com.google.android.gms.googlecertificates, version >= 4
+12-23 06:41:18.043 11719 11779 W .dawanlocation: Unsupported class loader
+12-23 06:41:18.049  2560  2589 I s.nexuslaunche: Waiting for a blocking GC ProfileSaver
+12-23 06:41:18.055  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3a2cc29)
+12-23 06:41:18.058 11719 11749 I TestRunner: finished: insert_then_observe_returns_saved_center(com.example.dawanlocations.DatabasePersistenceAndroidTest)

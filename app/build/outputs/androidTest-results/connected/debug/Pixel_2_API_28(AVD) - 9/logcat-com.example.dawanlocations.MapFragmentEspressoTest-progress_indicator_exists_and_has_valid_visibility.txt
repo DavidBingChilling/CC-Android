@@ -1,0 +1,65 @@
+12-23 06:41:20.883 11719 11749 I TestRunner: started: progress_indicator_exists_and_has_valid_visibility(com.example.dawanlocations.MapFragmentEspressoTest)
+12-23 06:41:20.894 11719 11749 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-23 06:41:20.922 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f5d965a in: DESTROYED
+12-23 06:41:20.948  1775  2355 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{da9c4ba token=Token{e7301e5 ActivityRecord{7119cdc u0 com.example.dawanlocations/.presentation.MainActivity t42}}}#0
+12-23 06:41:20.958  2059  3428 I Places  : Converted 0 out of 1 WiFi scans
+12-23 06:41:21.043  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@90401fc)
+12-23 06:41:21.045  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@90401fc)
+12-23 06:41:21.048  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_LOCATION, 1, Location[gps 37.421998,-122.084000 hAcc=20 et=?!? alt=5.0 vel=0.0 bear=0.0 vAcc=??? sAcc=??? bAcc=???])
+12-23 06:41:21.051  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_LOCATION, 1, Location[gps 37.421998,-122.084000 hAcc=20 et=+55m28s502ms alt=5.0 vel=0.0 bear=0.0 vAcc=??? sAcc=??? bAcc=??? {Bundle[{satellites=0, maxCn0=0, meanCn0=0}]}])
+12-23 06:41:21.109 11719 11719 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@578b9a4
+12-23 06:41:21.133  2059 11645 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:21.144 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f84b6c5 in: PRE_ON_CREATE
+12-23 06:41:21.144  2059 11859 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:21.145 11719 11719 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-23 06:41:21.169  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:21.176 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f84b6c5 in: CREATED
+12-23 06:41:21.176 11719 11719 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.dawanlocations.presentation.MainActivity@f84b6c5
+12-23 06:41:21.215 11719 11719 D MapsInitializer: preferredRenderer: null
+12-23 06:41:21.215 11719 11719 D zzcc    : preferredRenderer: null
+12-23 06:41:21.217 11719 11719 I Google Maps Android API: Google Play services package version: 16089022
+12-23 06:41:21.249  2059 11868 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:21.317  2059 11869 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:21.337  2059 11645 I PlaceInferenceEngine: No beacon scan available - ignoring candidates.
+12-23 06:41:21.357  2059 11643 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:21.395 11719 11883 I okhttp.OkHttpClient: --> GET https://dawan.org/public/location/
+12-23 06:41:21.411 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f84b6c5 in: STARTED
+12-23 06:41:21.412 11719 11719 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.dawanlocations.presentation.MainActivity@f84b6c5
+12-23 06:41:21.413 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f84b6c5 in: RESUMED
+12-23 06:41:21.414 11719 11719 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.dawanlocations.presentation.MainActivity@f84b6c5
+12-23 06:41:21.428  2059 11860 W ctxmgr  : [AclManager]No 3 for (accnt=account#-517948760#, com.google.android.gms(10013):UserVelocityProducer, vrsn=16089022, 0, 3pPkg = null ,  3pMdlId = null ,  pid = 2059). Was: 3 for 1, account#-517948760# [CONTEXT service_id=47 ]
+12-23 06:41:21.518  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:21.527  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:21.529  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:21.529 11719 11883 I okhttp.OkHttpClient: <-- 200 https://dawan.org/public/location/ (134ms, unknown-length body)
+12-23 06:41:21.543  7925  7953 D EGL_emulation: eglMakeCurrent: 0xdf805120: ver 2 0 (tinfo 0xdf803220)
+12-23 06:41:21.571 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:21.572 11719 11880 D HostConnection: HostConnection::get() New Host Connection established 0xdf82ce00, tid 11880
+12-23 06:41:21.573 11719 11880 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:21.592 11719 11880 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:21.592 11719 11880 D EGL_emulation: eglCreateContext: 0xc548e840: maj 1 min 0 rcv 1
+12-23 06:41:21.595  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4984832
+12-23 06:41:21.600  2560  2805 D EGL_emulation: eglMakeCurrent: 0xcbcc1dc0: ver 2 0 (tinfo 0xcbefef30)
+12-23 06:41:21.620  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:21.622 11719 11880 D EGL_emulation: eglMakeCurrent: 0xc548e840: ver 1 0 (tinfo 0xc6026780)
+12-23 06:41:21.681  1938  1960 I ActivityManager: Displayed com.example.dawanlocations/.presentation.MainActivity: +503ms
+12-23 06:41:21.731  1775  1886 W SurfaceFlinger: Attempting to destroy on removed layer: 66b56c5 Toast#0
+12-23 06:41:21.736  2721  2721 I GoogleInputMethod: onFinishInput() : Dummy InputConnection bound
+12-23 06:41:21.741  2721  2721 I GoogleInputMethod: onStartInput() : Dummy InputConnection bound
+12-23 06:41:21.817  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:21.818 11719 11736 I .dawanlocation: Background concurrent copying GC freed 20233(1623KB) AllocSpace objects, 24(1320KB) LOS objects, 50% free, 5MB/11MB, paused 686us total 253.137ms
+12-23 06:41:21.823  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:21.825  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:21.842 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:21.843  2059 11860 E ctxmgr  : [ProducerStatusImpl]updateStateForNewContextData: inactive, contextName=1 [CONTEXT service_id=47 ]
+12-23 06:41:21.844  2059 11860 E ctxmgr  : [ProducerStatusImpl]updateStateForNewContextData: inactive, contextName=1 [CONTEXT service_id=47 ]
+12-23 06:41:21.878  1775  1802 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.example.dawanlocations#0
+12-23 06:41:21.878  1775  1802 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.example.dawanlocations#0
+12-23 06:41:21.905  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4984832
+12-23 06:41:21.913 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:21.926  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4984832
+12-23 06:41:21.964 11719 11719 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> or view has effective visibility <GONE>)}' assertion on view view.getId() is <2131231085/com.example.dawanlocations:id/progress>
+12-23 06:41:21.966  1775  1775 W SurfaceFlinger: couldn't log to binary event log: overflow.
+12-23 06:41:21.966  1775  1775 W SurfaceFlinger: couldn't log to binary event log: overflow.
+12-23 06:41:21.980  2059  8026 V NativeCrypto: Read error: ssl=0xdf818a38: I/O error during system call, Connection timed out
+12-23 06:41:21.989 11719 11749 I TestRunner: finished: progress_indicator_exists_and_has_valid_visibility(com.example.dawanlocations.MapFragmentEspressoTest)

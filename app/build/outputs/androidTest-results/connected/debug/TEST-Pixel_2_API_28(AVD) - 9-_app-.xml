@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.example.dawanlocations.AppContextInstrumentedTest" tests="6" failures="0" errors="0" skipped="0" time="14.955" timestamp="2025-12-23T05:41:30" hostname="localhost">
+  <properties>
+    <property name="device" value="Pixel_2_API_28(AVD) - 9" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="app_context_is_correct" classname="com.example.dawanlocations.AppContextInstrumentedTest" time="0.028" />
+  <testcase name="app_launches_and_displays_root_view" classname="com.example.dawanlocations.AppLaunchEspressoTest" time="3.77" />
+  <testcase name="insert_then_observe_returns_saved_center" classname="com.example.dawanlocations.DatabasePersistenceAndroidTest" time="0.002" />
+  <testcase name="app_starts_and_shows_containers" classname="com.example.dawanlocations.MainActivityTest" time="1.271" />
+  <testcase name="progress_indicator_exists_and_has_valid_visibility" classname="com.example.dawanlocations.MapFragmentEspressoTest" time="1.107" />
+  <testcase name="map_view_is_displayed" classname="com.example.dawanlocations.MapFragmentEspressoTest" time="1.967" />
+</testsuite>

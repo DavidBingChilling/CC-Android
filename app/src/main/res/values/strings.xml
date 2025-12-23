@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Dawan Locations</string>
+    <string name="loading">Chargement…</string>
+    <string name="offline_data">Données hors connexion</string>
+    <string name="error_generic">Une erreur est survenue</string>
+    <string name="details_title">Détails du centre</string>
+    <string name="no_selection">Sélectionnez un centre sur la carte</string>
+</resources>

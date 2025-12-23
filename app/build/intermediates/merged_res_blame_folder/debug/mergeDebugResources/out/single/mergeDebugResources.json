@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.dawanlocations.app-debug-37:/layout_fragment_map.xml.flat",
+        "source": "com.example.dawanlocations.app-main-39:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.example.dawanlocations.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.example.dawanlocations.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.dawanlocations.app-debug-37:/layout_fragment_details.xml.flat",
+        "source": "com.example.dawanlocations.app-main-39:/layout/fragment_details.xml"
+    }
+]

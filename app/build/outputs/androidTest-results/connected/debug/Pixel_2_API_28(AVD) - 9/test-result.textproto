@@ -1,0 +1,328 @@
+# 2025-12-23T05:41:30.221377600Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 6
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "AppContextInstrumentedTest"
+    test_package: "com.example.dawanlocations"
+    test_method: "app_context_is_correct"
+    start_time {
+      seconds: 1766468475
+      nanos: 153000000
+    }
+    end_time {
+      seconds: 1766468475
+      nanos: 185000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\logcat-com.example.dawanlocations.AppContextInstrumentedTest-app_context_is_correct.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AppLaunchEspressoTest"
+    test_package: "com.example.dawanlocations"
+    test_method: "app_launches_and_displays_root_view"
+    start_time {
+      seconds: 1766468475
+      nanos: 202000000
+    }
+    end_time {
+      seconds: 1766468479
+      nanos: 45000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\logcat-com.example.dawanlocations.AppLaunchEspressoTest-app_launches_and_displays_root_view.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DatabasePersistenceAndroidTest"
+    test_package: "com.example.dawanlocations"
+    test_method: "insert_then_observe_returns_saved_center"
+    start_time {
+      seconds: 1766468479
+      nanos: 49000000
+    }
+    end_time {
+      seconds: 1766468479
+      nanos: 56000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\logcat-com.example.dawanlocations.DatabasePersistenceAndroidTest-insert_then_observe_returns_saved_center.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainActivityTest"
+    test_package: "com.example.dawanlocations"
+    test_method: "app_starts_and_shows_containers"
+    start_time {
+      seconds: 1766468479
+      nanos: 61000000
+    }
+    end_time {
+      seconds: 1766468480
+      nanos: 334000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\logcat-com.example.dawanlocations.MainActivityTest-app_starts_and_shows_containers.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MapFragmentEspressoTest"
+    test_package: "com.example.dawanlocations"
+    test_method: "progress_indicator_exists_and_has_valid_visibility"
+    start_time {
+      seconds: 1766468481
+      nanos: 767000000
+    }
+    end_time {
+      seconds: 1766468482
+      nanos: 875000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\logcat-com.example.dawanlocations.MapFragmentEspressoTest-progress_indicator_exists_and_has_valid_visibility.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MapFragmentEspressoTest"
+    test_package: "com.example.dawanlocations"
+    test_method: "map_view_is_displayed"
+    start_time {
+      seconds: 1766468485
+      nanos: 27000000
+    }
+    end_time {
+      seconds: 1766468486
+      nanos: 995000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\logcat-com.example.dawanlocations.MapFragmentEspressoTest-map_view_is_displayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "C:\\Users\\david\\OneDrive\\Desktop\\CC\\DawanLocationsMap\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Pixel_2_API_28(AVD) - 9\\testlog\\test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

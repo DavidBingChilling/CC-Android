@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.DawanLocations" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Thème simple -->
+        <item name="colorPrimary">@android:color/holo_blue_dark</item>
+        <item name="colorPrimaryVariant">@android:color/holo_blue_light</item>
+        <item name="colorSecondary">@android:color/holo_green_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,2 @@
+12-23 06:41:14.279 11719 11749 I TestRunner: started: app_context_is_correct(com.example.dawanlocations.AppContextInstrumentedTest)
+12-23 06:41:14.287 11719 11749 I TestRunner: finished: app_context_is_correct(com.example.dawanlocations.AppContextInstrumentedTest)

@@ -1,0 +1,220 @@
+12-23 06:41:14.291 11719 11749 I TestRunner: started: app_launches_and_displays_root_view(com.example.dawanlocations.AppLaunchEspressoTest)
+12-23 06:41:14.310 11719 11749 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-23 06:41:14.533 11719 11719 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@dbefc9c
+12-23 06:41:14.624  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:14.666 11719 11719 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-23 06:41:14.695 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@1e0eed2 in: PRE_ON_CREATE
+12-23 06:41:14.697 11719 11719 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-23 06:41:14.739 11719 11719 W .dawanlocation: Accessing hidden field Landroid/graphics/Insets;->left:I (light greylist, linking)
+12-23 06:41:14.739 11719 11719 W .dawanlocation: Accessing hidden field Landroid/graphics/Insets;->top:I (light greylist, linking)
+12-23 06:41:14.739 11719 11719 W .dawanlocation: Accessing hidden field Landroid/graphics/Insets;->right:I (light greylist, linking)
+12-23 06:41:14.739 11719 11719 W .dawanlocation: Accessing hidden field Landroid/graphics/Insets;->bottom:I (light greylist, linking)
+12-23 06:41:14.849 11719 11719 W .dawanlocation: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (light greylist, reflection)
+12-23 06:41:14.950 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@1e0eed2 in: CREATED
+12-23 06:41:14.950 11719 11719 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.dawanlocations.presentation.MainActivity@1e0eed2
+12-23 06:41:14.993  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cda2d43)
+12-23 06:41:14.993  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@cda2d43)
+12-23 06:41:14.999  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:15.057 11719 11719 D MapsInitializer: preferredRenderer: null
+12-23 06:41:15.058 11719 11719 D zzcc    : preferredRenderer: null
+12-23 06:41:15.081 11719 11719 I zzcc    : Making Creator dynamically
+12-23 06:41:15.112  2059  4166 W ProviderHelper: Unknown dynamite feature maps_core_dynamite
+12-23 06:41:15.125 11719 11719 W DynamiteModule: Local module descriptor class for com.google.android.gms.maps_core_dynamite not found.
+12-23 06:41:15.126 11719 11719 I DynamiteModule: Considering local module com.google.android.gms.maps_core_dynamite:0 and remote module com.google.android.gms.maps_core_dynamite:0
+12-23 06:41:15.126 11719 11719 D zzcc    : Attempting to load maps_dynamite again.
+12-23 06:41:15.145 11719 11719 W .dawanlocation: Unsupported class loader
+12-23 06:41:15.167 11719 11719 I DynamiteModule: Considering local module com.google.android.gms.maps_dynamite:0 and remote module com.google.android.gms.maps_dynamite:221
+12-23 06:41:15.168 11719 11719 I DynamiteModule: Selected remote version of com.google.android.gms.maps_dynamite, version >= 221
+12-23 06:41:15.168 11719 11719 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-23 06:41:15.256 11719 11719 W .dawanlocation: Unsupported class loader
+12-23 06:41:15.267 11719 11719 W .dawanlocation: Skipping duplicate class check due to unsupported classloader
+12-23 06:41:15.334  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:15.342  2560  2805 D EGL_emulation: eglMakeCurrent: 0xcbcc1dc0: ver 2 0 (tinfo 0xcbefef30)
+12-23 06:41:15.356 11719 11719 I Google Maps Android API: Google Play services client version: 18020000
+12-23 06:41:15.371 11719 11719 D MapsInitializer: loadedRenderer: LEGACY
+12-23 06:41:15.371 11719 11719 D zzcc    : preferredRenderer: null
+12-23 06:41:15.379 11719 11719 I Google Maps Android API: Google Play services package version: 16089022
+12-23 06:41:15.386  7925  7953 D EGL_emulation: eglMakeCurrent: 0xdf805120: ver 2 0 (tinfo 0xdf803220)
+12-23 06:41:15.392  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:15.408  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:15.641 11719 11719 W .dawanlocation: Accessing hidden field Ljava/nio/Buffer;->address:J (light greylist, reflection)
+12-23 06:41:15.994  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4d450ee)
+12-23 06:41:15.994  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@4d450ee)
+12-23 06:41:16.120 11719 11719 W .dawanlocation: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (light greylist, reflection)
+12-23 06:41:16.120 11719 11719 W .dawanlocation: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (light greylist, reflection)
+12-23 06:41:16.120 11719 11719 W .dawanlocation: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (light greylist, reflection)
+12-23 06:41:16.120 11719 11719 W .dawanlocation: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (light greylist, reflection)
+12-23 06:41:16.127 11719 11719 W .dawanlocation: Accessing hidden method Ldalvik/system/CloseGuard;->get()Ldalvik/system/CloseGuard; (light greylist, reflection)
+12-23 06:41:16.127 11719 11719 W .dawanlocation: Accessing hidden method Ldalvik/system/CloseGuard;->open(Ljava/lang/String;)V (light greylist, reflection)
+12-23 06:41:16.127 11719 11719 W .dawanlocation: Accessing hidden method Ldalvik/system/CloseGuard;->warnIfOpen()V (light greylist, reflection)
+12-23 06:41:16.129 11719 11719 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-23 06:41:16.229 11719 11719 W .dawanlocation: Accessing hidden method Landroid/graphics/FontFamily;-><init>()V (light greylist, reflection)
+12-23 06:41:16.229 11719 11719 W .dawanlocation: Accessing hidden method Landroid/graphics/FontFamily;->addFontFromAssetManager(Landroid/content/res/AssetManager;Ljava/lang/String;IZIII[Landroid/graphics/fonts/FontVariationAxis;)Z (light greylist, reflection)
+12-23 06:41:16.229 11719 11719 W .dawanlocation: Accessing hidden method Landroid/graphics/FontFamily;->addFontFromBuffer(Ljava/nio/ByteBuffer;I[Landroid/graphics/fonts/FontVariationAxis;II)Z (light greylist, reflection)
+12-23 06:41:16.229 11719 11719 W .dawanlocation: Accessing hidden method Landroid/graphics/FontFamily;->freeze()Z (light greylist, reflection)
+12-23 06:41:16.229 11719 11719 W .dawanlocation: Accessing hidden method Landroid/graphics/FontFamily;->abortCreation()V (light greylist, reflection)
+12-23 06:41:16.230 11719 11719 W .dawanlocation: Accessing hidden method Landroid/graphics/Typeface;->createFromFamiliesWithDefault([Landroid/graphics/FontFamily;Ljava/lang/String;II)Landroid/graphics/Typeface; (light greylist, reflection)
+12-23 06:41:16.245 11719 11780 I okhttp.OkHttpClient: --> GET https://dawan.org/public/location/
+12-23 06:41:16.250 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@1e0eed2 in: STARTED
+12-23 06:41:16.250 11719 11719 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.dawanlocations.presentation.MainActivity@1e0eed2
+12-23 06:41:16.252 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@1e0eed2 in: RESUMED
+12-23 06:41:16.253 11719 11719 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.dawanlocations.presentation.MainActivity@1e0eed2
+12-23 06:41:16.256 11719 11719 D OpenGLRenderer: HWUI GL Pipeline
+12-23 06:41:16.283  1775  2355 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 06:41:16.383  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:16.388 11719 11784 D HostConnection: HostConnection::get() New Host Connection established 0xddf2eb20, tid 11784
+12-23 06:41:16.391 11719 11784 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:16.401  1648  1691 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:16.408  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:16.459 11719 11784 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 06:41:16.459 11719 11784 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 06:41:16.459 11719 11784 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 06:41:16.459 11719 11784 D OpenGLRenderer: Swap behavior 1
+12-23 06:41:16.461 11719 11784 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-23 06:41:16.461 11719 11784 D OpenGLRenderer: Swap behavior 0
+12-23 06:41:16.567 11719 11784 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:16.567 11719 11784 D EGL_emulation: eglCreateContext: 0xdcd4c600: maj 2 min 0 rcv 2
+12-23 06:41:16.586 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:16.591  1775  2058 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 06:41:16.631 11719 11784 D HostConnection: createUnique: call
+12-23 06:41:16.632 11719 11784 D HostConnection: HostConnection::get() New Host Connection established 0xcd16f960, tid 11784
+12-23 06:41:16.660 11719 11784 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:16.662 11719 11784 E eglCodecCommon: GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 06:41:16.676 11719 11778 D HostConnection: HostConnection::get() New Host Connection established 0xdf82c7c0, tid 11778
+12-23 06:41:16.683 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:16.704 11719 11780 I okhttp.OkHttpClient: <-- 200 https://dawan.org/public/location/ (458ms, unknown-length body)
+12-23 06:41:16.713 11719 11778 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:16.758 11719 11778 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:16.760 11719 11778 D EGL_emulation: eglCreateContext: 0xdf805d80: maj 1 min 0 rcv 1
+12-23 06:41:16.783  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4984832
+12-23 06:41:16.858 11719 11778 D EGL_emulation: eglMakeCurrent: 0xdf805d80: ver 1 0 (tinfo 0xdf8039f0)
+12-23 06:41:16.890  1938  1960 I ActivityManager: Displayed com.example.dawanlocations/.presentation.MainActivity: +2s368ms
+12-23 06:41:16.903 11719 11719 W .dawanlocation: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (light greylist, reflection)
+12-23 06:41:16.903 11719 11719 W .dawanlocation: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (light greylist, reflection)
+12-23 06:41:16.903 11719 11719 W .dawanlocation: Accessing hidden method Landroid/os/Trace;->traceCounter(JLjava/lang/String;I)V (light greylist, reflection)
+12-23 06:41:16.994  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6983e20)
+12-23 06:41:17.004  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@6983e20)
+12-23 06:41:17.040  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:17.065  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:17.067  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 262144
+12-23 06:41:17.094  1775  1798 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.example.dawanlocations#0
+12-23 06:41:17.094  1775  1798 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.example.dawanlocations#0
+12-23 06:41:17.101 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:17.097  2721  2721 I GoogleInputMethod: onFinishInput() : Dummy InputConnection bound
+12-23 06:41:17.161  2721  2721 I GoogleInputMethod: onStartInput() : Dummy InputConnection bound
+12-23 06:41:17.193  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4984832
+12-23 06:41:17.203 11719 11749 W FileTestStorage: Output properties is not supported.
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: enableTracing failed. You may need to upgrade your androidx.tracing:tracing version
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: java.lang.NoSuchMethodError: No static method forceEnableAppTracing()V in class Landroidx/tracing/Trace; or its super classes (declaration of 'androidx.tracing.Trace' appears in /data/app/com.example.dawanlocations-mdhVYJ3TVJHIeyAppMEvWg==/base.apk)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.platform.tracing.AndroidXTracer.enableTracing(AndroidXTracer.java:57)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<init>(Tracing.java:53)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.<clinit>(Tracing.java:49)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.platform.tracing.Tracing.getInstance(Tracing.java:62)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule.providesTracing(BaseLayerModule.java:190)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.providesTracing(BaseLayerModule_ProvidesTracingFactory.java:37)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:29)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.base.BaseLayerModule_ProvidesTracingFactory.get(BaseLayerModule_ProvidesTracingFactory.java:11)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:47)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:34)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.base.IdlingResourceRegistry_Factory.get(IdlingResourceRegistry_Factory.java:12)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.core.internal.deps.dagger.internal.DoubleCheck.get(DoubleCheck.java:47)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.DaggerBaseLayerComponent$BaseLayerComponentImpl.idlingResourceRegistry(DaggerBaseLayerComponent.java:275)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.Espresso.<clinit>(Espresso.java:64)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.espresso.Espresso.onView(Espresso.java:86)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at com.example.dawanlocations.AppLaunchEspressoTest.app_launches_and_displays_root_view(AppLaunchEspressoTest.java:40)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at java.lang.reflect.Method.invoke(Native Method)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-23 06:41:17.210 11719 11749 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-23 06:41:17.211 11719 11749 E AndroidXTracer: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-23 06:41:17.211 11719 11749 E AndroidXTracer: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-23 06:41:17.211 11719 11749 E AndroidXTracer: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2145)
+12-23 06:41:17.211 11719 11749 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-23 06:41:17.216 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:17.254 11719 11749 D EventInjectionStrategy: Creating injection strategy with input manager.
+12-23 06:41:17.254 11719 11749 W .dawanlocation: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (light greylist, reflection)
+12-23 06:41:17.256 11719 11749 W .dawanlocation: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (light greylist, reflection)
+12-23 06:41:17.257 11719 11749 W .dawanlocation: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (light greylist, reflection)
+12-23 06:41:17.306 11719 11719 W .dawanlocation: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (light greylist, reflection)
+12-23 06:41:17.306 11719 11719 W .dawanlocation: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (light greylist, reflection)
+12-23 06:41:17.306 11719 11719 W .dawanlocation: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (light greylist, reflection)
+12-23 06:41:17.313 11719 11719 W .dawanlocation: Accessing hidden method Landroid/view/WindowManagerGlobal;->getInstance()Landroid/view/WindowManagerGlobal; (light greylist, reflection)
+12-23 06:41:17.313 11719 11719 W .dawanlocation: Accessing hidden field Landroid/view/WindowManagerGlobal;->mViews:Ljava/util/ArrayList; (light greylist, reflection)
+12-23 06:41:17.316  1775  1775 W SurfaceFlinger: couldn't log to binary event log: overflow.
+12-23 06:41:17.316  1775  1775 W SurfaceFlinger: couldn't log to binary event log: overflow.
+12-23 06:41:17.329 11719 11719 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <16908290/android:id/content>
+12-23 06:41:17.378 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@1e0eed2 in: PAUSED
+12-23 06:41:17.378 11719 11719 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.example.dawanlocations.presentation.MainActivity@1e0eed2
+12-23 06:41:17.407  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.457 11811 11811 I nlocations.tes: Late-enabling -Xcheck:jni
+12-23 06:41:17.488 11811 11811 W nlocations.tes: Unexpected CPU variant for X86 using defaults: x86
+12-23 06:41:17.537  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.556 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:17.577 11811 11811 I nlocations.tes: The ClassLoaderContext is a special shared library.
+12-23 06:41:17.578 11811 11811 I nlocations.tes: The ClassLoaderContext is a special shared library.
+12-23 06:41:17.685 11811 11811 D OpenGLRenderer: HWUI GL Pipeline
+12-23 06:41:17.700  1775  1798 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 06:41:17.734  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.734 11811 11836 D HostConnection: HostConnection::get() New Host Connection established 0xdf84a0f0, tid 11836
+12-23 06:41:17.738  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.743  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.753 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@1e0eed2 in: STOPPED
+12-23 06:41:17.754 11719 11719 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.example.dawanlocations.presentation.MainActivity@1e0eed2
+12-23 06:41:17.765 11811 11836 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:17.768 11811 11836 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-23 06:41:17.768 11811 11836 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-23 06:41:17.769 11811 11836 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 06:41:17.769 11811 11836 D OpenGLRenderer: Swap behavior 1
+12-23 06:41:17.769 11811 11836 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-23 06:41:17.769 11811 11836 D OpenGLRenderer: Swap behavior 0
+12-23 06:41:17.798 11811 11836 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:17.798 11811 11836 D EGL_emulation: eglCreateContext: 0xdf805120: maj 2 min 0 rcv 2
+12-23 06:41:17.801 11811 11836 D EGL_emulation: eglMakeCurrent: 0xdf805120: ver 2 0 (tinfo 0xdf803350)
+12-23 06:41:17.805 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@1e0eed2 in: DESTROYED
+12-23 06:41:17.805 11719 11719 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-23 06:41:17.807  1775  2058 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-23 06:41:17.813 11811 11836 D HostConnection: createUnique: call
+12-23 06:41:17.813 11811 11836 D HostConnection: HostConnection::get() New Host Connection established 0xdf84a460, tid 11836
+12-23 06:41:17.833  1938  4178 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 06:41:17.833  1938  4178 D OpenGLRenderer: Swap behavior 1
+12-23 06:41:17.835  1938  4178 D HostConnection: HostConnection::get() New Host Connection established 0xc2cb84d0, tid 4178
+12-23 06:41:17.835  1938  4178 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:17.835  1938  4178 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-23 06:41:17.835  1938  4178 D OpenGLRenderer: Swap behavior 0
+12-23 06:41:17.859 11811 11836 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:17.859 11811 11836 E eglCodecCommon: GoldfishAddressSpaceHostMemoryAllocator: ioctl_ping failed for device_type=5, ret=-1
+12-23 06:41:17.863 11811 11836 D EGL_emulation: eglMakeCurrent: 0xdf805120: ver 2 0 (tinfo 0xdf803350)
+12-23 06:41:17.875  1938  4178 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:17.875  1938  4178 D EGL_emulation: eglCreateContext: 0xdcd6d980: maj 2 min 0 rcv 2
+12-23 06:41:17.885  1938  4178 D EGL_emulation: eglMakeCurrent: 0xdcd6d980: ver 2 0 (tinfo 0xc0d70de0)
+12-23 06:41:17.922  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.930  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.945 11719 11779 W DynamiteModule: Local module descriptor class for com.google.android.gms.googlecertificates not found.
+12-23 06:41:17.959  1648  3326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:17.984 11719 11749 I TestRunner: finished: app_launches_and_displays_root_view(com.example.dawanlocations.AppLaunchEspressoTest)

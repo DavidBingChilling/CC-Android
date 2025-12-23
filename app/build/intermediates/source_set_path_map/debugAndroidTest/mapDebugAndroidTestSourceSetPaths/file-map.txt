@@ -1,0 +1,5 @@
+com.example.dawanlocations.test.app-core-1.6.1-0 C:\Users\david\.gradle\caches\transforms-3\c9c58b706ba3c9e0c67220d24ea0918c\transformed\core-1.6.1\res
+com.example.dawanlocations.test.app-androidTest-1 C:\Users\david\OneDrive\Desktop\CC\DawanLocationsMap\app\build\generated\res\resValues\androidTest\debug
+com.example.dawanlocations.test.app-mergeDebugAndroidTestResources-2 C:\Users\david\OneDrive\Desktop\CC\DawanLocationsMap\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.dawanlocations.test.app-mergeDebugAndroidTestResources-3 C:\Users\david\OneDrive\Desktop\CC\DawanLocationsMap\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.dawanlocations.test.app-debugAndroidTest-4 C:\Users\david\OneDrive\Desktop\CC\DawanLocationsMap\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

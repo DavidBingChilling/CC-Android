@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+id detailsContainer
+id detailsText
+id detailsTitle
+id mapContainer
+id mapView
+id progress
+layout activity_main
+layout fragment_details
+layout fragment_map
+string app_name
+string details_title
+string error_generic
+string loading
+string no_selection
+string offline_data
+style Theme.DawanLocations

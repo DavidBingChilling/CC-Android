@@ -1,0 +1,81 @@
+12-23 06:41:24.126 11719 11749 I TestRunner: started: map_view_is_displayed(com.example.dawanlocations.MapFragmentEspressoTest)
+12-23 06:41:24.141 11719 11749 I MonitoringInstr: Unstopped activity count: 1
+12-23 06:41:24.246 11719 11749 I chatty  : uid=10088(com.example.dawanlocations) roidJUnitRunner identical 2 lines
+12-23 06:41:24.297 11719 11749 I MonitoringInstr: Unstopped activity count: 1
+12-23 06:41:24.295  1775  2355 W SurfaceFlinger: Attempting to destroy on removed layer: de1fbf Toast#0
+12-23 06:41:24.331  1938  4178 I OpenGLRenderer: Initialized EGL, version 1.4
+12-23 06:41:24.332  1938  4178 D OpenGLRenderer: Swap behavior 1
+12-23 06:41:24.347  1938  4178 D HostConnection: HostConnection::get() New Host Connection established 0xc2cb84d0, tid 4178
+12-23 06:41:24.348 11719 11749 I MonitoringInstr: Unstopped activity count: 1
+12-23 06:41:24.503 11719 11749 I chatty  : uid=10088(com.example.dawanlocations) roidJUnitRunner identical 3 lines
+12-23 06:41:24.553 11719 11749 I MonitoringInstr: Unstopped activity count: 1
+12-23 06:41:24.598 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f84b6c5 in: STOPPED
+12-23 06:41:24.600 11719 11719 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.example.dawanlocations.presentation.MainActivity@f84b6c5
+12-23 06:41:24.677 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@f84b6c5 in: DESTROYED
+12-23 06:41:24.677 11719 11719 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-23 06:41:24.730  1938  4178 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:24.731  1938  4178 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-23 06:41:24.731  1938  4178 D OpenGLRenderer: Swap behavior 0
+12-23 06:41:24.732 11719 11749 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-23 06:41:24.740 11719 11719 I Choreographer: Skipped 54 frames!  The application may be doing too much work on its main thread.
+12-23 06:41:24.775  1775  1802 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{8d41e8 token=Token{5a9f0b ActivityRecord{92a7eda u0 com.example.dawanlocations/.presentation.MainActivity t43}}}#0
+12-23 06:41:24.926  1938  4178 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:24.926  1938  4178 D EGL_emulation: eglCreateContext: 0xdcd6dbc0: maj 2 min 0 rcv 2
+12-23 06:41:24.944 11719 11719 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@d4d21e
+12-23 06:41:24.953  1938  4178 D EGL_emulation: eglMakeCurrent: 0xdcd6dbc0: ver 2 0 (tinfo 0xc0d70de0)
+12-23 06:41:24.955  1648  1691 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:25.044  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c3bf120)
+12-23 06:41:25.046  1938  1951 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@c3bf120)
+12-23 06:41:25.064  2059  3428 I Places  : ?: PlacesBleScanner start() with priority 2
+12-23 06:41:25.086  2059  3428 I PlaceInferenceEngine: [anon] Changed inference mode: 1
+12-23 06:41:25.115  2059  3428 I Places  : Converted 0 out of 1 WiFi scans
+12-23 06:41:25.128  2059 11869 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:25.157  2059 11859 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:25.158  2059 11860 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:25.210  2059  3428 I PlaceInferenceEngine: [anon] Changed inference mode: 1
+12-23 06:41:25.236  2059 11869 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:25.318  1648  1691 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:25.428  2059  8026 I PlaceInferenceEngine: No beacon scan available - ignoring candidates.
+12-23 06:41:25.487 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@5c51af7 in: PRE_ON_CREATE
+12-23 06:41:25.488 11719 11719 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-23 06:41:25.494 11719 11719 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-23 06:41:25.497  1938  1947 I system_server: NativeAlloc concurrent copying GC freed 18246(1088KB) AllocSpace objects, 7(332KB) LOS objects, 35% free, 10MB/16MB, paused 597us total 1.016s
+12-23 06:41:25.504  7925  7936 I earchbox:searc: Background concurrent copying GC freed 132597(5MB) AllocSpace objects, 0(0B) LOS objects, 46% free, 6MB/12MB, paused 60.241ms total 2.276s
+12-23 06:41:25.563  2059  8026 I Places  : ?: Couldn't find platform key file.
+12-23 06:41:25.586 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@5c51af7 in: CREATED
+12-23 06:41:25.586 11719 11719 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.dawanlocations.presentation.MainActivity@5c51af7
+12-23 06:41:25.587 11719 11719 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.dawanlocations.presentation.MainActivity@5c51af7
+12-23 06:41:25.605  7925  7953 D EGL_emulation: eglMakeCurrent: 0xdf805120: ver 2 0 (tinfo 0xdf803220)
+12-23 06:41:25.611  2560  2805 D EGL_emulation: eglMakeCurrent: 0xcbcc1dc0: ver 2 0 (tinfo 0xcbefef30)
+12-23 06:41:25.620  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:25.633  2082  2332 D EGL_emulation: eglMakeCurrent: 0xdf8058a0: ver 2 0 (tinfo 0xdf8039d0)
+12-23 06:41:25.640 11719 11719 D MapsInitializer: preferredRenderer: null
+12-23 06:41:25.640 11719 11719 D zzcc    : preferredRenderer: null
+12-23 06:41:25.645 11719 11719 I Google Maps Android API: Google Play services package version: 16089022
+12-23 06:41:25.682  7925 11865 I EventLogSendingHelper: Sending log events.
+12-23 06:41:25.784  2059 11645 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-23 06:41:25.809  2059 11645 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@16089022@16.0.89 (040700-239467275):2)
+12-23 06:41:25.809  2059 11645 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@16089022@16.0.89 (040700-239467275):2)
+12-23 06:41:25.874 11719 11901 I okhttp.OkHttpClient: --> GET https://dawan.org/public/location/
+12-23 06:41:25.888 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@5c51af7 in: STARTED
+12-23 06:41:25.888 11719 11719 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.dawanlocations.presentation.MainActivity@5c51af7
+12-23 06:41:25.888 11719 11719 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.dawanlocations.presentation.MainActivity@5c51af7
+12-23 06:41:25.890 11719 11719 D LifecycleMonitor: Lifecycle status change: com.example.dawanlocations.presentation.MainActivity@5c51af7 in: RESUMED
+12-23 06:41:25.890 11719 11719 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.dawanlocations.presentation.MainActivity@5c51af7
+12-23 06:41:25.891 11719 11719 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.dawanlocations.presentation.MainActivity@5c51af7
+12-23 06:41:25.898  2059  2076 I .gms.persisten: Background concurrent copying GC freed 118919(5MB) AllocSpace objects, 22(624KB) LOS objects, 39% free, 9MB/15MB, paused 18.498ms total 2.607s
+12-23 06:41:25.982  1648  1691 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:25.986  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:25.988  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-23 06:41:26.012 11719 11784 D EGL_emulation: eglMakeCurrent: 0xdcd4c600: ver 2 0 (tinfo 0xe5559620)
+12-23 06:41:26.022 11719 11897 D HostConnection: HostConnection::get() New Host Connection established 0xdf82d490, tid 11897
+12-23 06:41:26.034  1938  1960 I ActivityManager: Displayed com.example.dawanlocations/.presentation.MainActivity: +1s115ms
+12-23 06:41:26.044  1938  9192 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@8e41614)
+12-23 06:41:26.046  2721  2721 I GoogleInputMethod: onFinishInput() : Dummy InputConnection bound
+12-23 06:41:26.046  2721  2721 I GoogleInputMethod: onStartInput() : Dummy InputConnection bound
+12-23 06:41:26.054 11719 11897 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_YUV420_888_to_NV21 ANDROID_EMU_YUV_Cache ANDROID_EMU_sync_buffer_data GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_2
+12-23 06:41:26.073 11719 11719 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131230972/com.example.dawanlocations:id/mapView>
+12-23 06:41:26.075 11719 11897 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-23 06:41:26.075 11719 11897 D EGL_emulation: eglCreateContext: 0xc548f740: maj 1 min 0 rcv 1
+12-23 06:41:26.081  1648  1648 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4984832
+12-23 06:41:26.115 11719 11749 I TestRunner: finished: map_view_is_displayed(com.example.dawanlocations.MapFragmentEspressoTest)
